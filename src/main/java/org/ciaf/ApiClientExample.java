@@ -45,7 +45,7 @@ public class ApiClientExample {
                 content.append(inputLine);
             }
 
-            // 🔹 7. Cerrar el flujo de lectura
+            //  7. Cerrar el flujo de lectura
             in.close();
 
             //  8. Cerrar la conexión HTTP
